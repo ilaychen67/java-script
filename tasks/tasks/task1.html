@@ -1,0 +1,28 @@
+<head>
+    <title>className Example</title>
+    <style>
+        .red p{ color: red; }
+        .blue p { color: blue; }
+        .green p {color: green;}
+    </style>
+  </head>
+  <body>
+    <div id="MyId" class="items">
+      <p class="parag">This is the first paragraph.</p>
+      <p class="parag">This is the second paragraph.</p>
+      <p class="parag">This is the third paragraph.</p>
+    </div>
+    
+    <button onClick="changeColor('red')">Make Red</button>
+    <button onClick="changeColor('blue')">Make Blue</button>
+    <button onClick="changeColor('green')">Make Green</button>
+
+   
+      <script>
+        function changeColor(color) {
+            const div = document.getElementById('MyId');
+            div.className = color;
+        }
+      </script>
+  </body>
+

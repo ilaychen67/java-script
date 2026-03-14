@@ -1,0 +1,23 @@
+<head>
+    <title>Toggle Theme</title>
+    <style>
+        .show{
+            display: block;
+        }
+        .vanish{
+            display:none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="MyId" class="show">div</div>
+    <button onClick="toggleDisplay()">Toggle display</button>
+
+    <script>
+        function toggleDisplay() {
+           const div = document.getElementById('MyId')
+           div.classList.toggle('vanish')
+        }
+    </script>
+</body>

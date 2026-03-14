@@ -1,0 +1,26 @@
+<head>
+    <title>Toggle Theme</title>
+    <style>
+        .light-theme {
+            background-color: white;
+            color: black;
+        }
+        .dark-theme {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body class="light-theme">
+    <p>This is a sample paragraph.</p>
+    <button onClick="toggleTheme()">Toggle Theme</button>
+
+    <script>
+        function toggleTheme() {
+           const body = document.body;
+           body.classList.toggle('light-theme');
+           body.classList.toggle('dark-theme');
+        }
+    </script>
+</body>
